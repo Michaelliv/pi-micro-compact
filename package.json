@@ -1,0 +1,18 @@
+{
+  "name": "pi-micro-compact",
+  "version": "0.1.0",
+  "description": "Trim tool output for older messages while preserving prefix cache and tool trajectory",
+  "keywords": [
+    "pi-package"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      ".pi/extensions/micro-compact"
+    ]
+  },
+  "author": "michaelliv",
+  "license": "MIT"
+}
